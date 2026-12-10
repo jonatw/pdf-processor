@@ -18,10 +18,10 @@
     "verify-preview": "node scripts/verify-preview.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "pyodide": "314.0.2",
     "sass": "^1.108.2",
-    "vite": "^8.4.0"
+    "vite": "^8.4.1"
   },
   "dependencies": {
     "bootstrap": "^5.3.9",
