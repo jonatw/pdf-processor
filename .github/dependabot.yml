@@ -16,6 +16,10 @@ updates:
       # test-runtime / production mismatch that the wasm-test CI blocks — but
       # suppressing the PR avoids unnecessary noise.
       - dependency-name: "pyodide"
+      # sass 2.x removed red()/green()/blue(); bootstrap 5.3.9 _functions.scss still uses them.
+      # Remove once bootstrap ships a sass-2-compatible release, then redo the major bump.
+      - dependency-name: "sass"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
